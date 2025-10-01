@@ -9,6 +9,11 @@ gem 'rails', '~> 6.1.0'
 # Use postgresql as the database for Active Record
 gem 'pg', '~> 1.1'
 
+# Use sqlite3 for development
+group :development, :test do
+  gem 'sqlite3', '~> 1.4'
+end
+
 # Use the Puma web server
 gem 'puma', '~> 5.0'
 
